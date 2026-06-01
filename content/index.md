@@ -1,35 +1,39 @@
 ---
-title: Welcome to Forage
+title: Introduction
 ---
-Forage DeepMind  
-Faculty of Applied Intelligence  
-**Open Life Journey by Adam Rosman**
+**Forage**  
+**Faculty of Applied Intelligence**
 
-© 2025 Adam Rosman – All rights reserved. No part of this course may be copied, stored, or shared in any form—electronic, mechanical, recording, or otherwise—without prior written permission from the publisher, Adam Rosman.
+**Open Life Journey**
+
+© 2026 Adam Rosman
+
+Licensed under CC BY-NC-SA 4.0.
 
 **Purpose**
 
-- Restore ownership of knowledge and decisions
-- Provide actionable knowledge
-- Enable informed decisions
-- Support sustainable growth
+- Improve decision clarity under constraints
+- Structure interpretation of complex systems
+- Provide applicable knowledge models
+- Support long-term capability development
 
 **Learning Outcomes**
 
-- Gain ownership of knowledge
-- Learn actionable insights
-- Make informed decisions
-- Apply knowledge effectively
-- Contribute back to others
+- Structure knowledge across domains
+- Improve decision-making under uncertainty
+- Apply framework-based reasoning
+- Analyze systems through causal relationships
+- Transfer models across contexts
 
-**USP**
+**Distinctives**
 
 - Available in Bahasa Melayu
-- Market-driven insights
+- Applied intelligence framework
+- Cross-domain structural analysis
 
 **Module**
 
 1. Lecture
-2. Short lecture, brief, demo, tutorial
-3. Self-learning, return assignment
-4. Workshop, pitching ideas
+2. Demonstration and guided instruction
+3. Independent study and assignment
+4. Workshop and application session
